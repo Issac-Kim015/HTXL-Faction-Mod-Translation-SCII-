@@ -1,0 +1,1 @@
+# HTXL-Faction-Mod-Translation-SCII-
